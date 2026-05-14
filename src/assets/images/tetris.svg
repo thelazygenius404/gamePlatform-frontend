@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f1a"/>
+      <stop offset="100%" style="stop-color:#1a0a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg2)"/>
+  <!-- Tetris blocks -->
+  <!-- I piece - cyan -->
+  <rect x="80"  y="80"  width="34" height="34" rx="3" fill="#06b6d4"/>
+  <rect x="118" y="80"  width="34" height="34" rx="3" fill="#06b6d4"/>
+  <rect x="156" y="80"  width="34" height="34" rx="3" fill="#06b6d4"/>
+  <rect x="194" y="80"  width="34" height="34" rx="3" fill="#06b6d4"/>
+  <!-- L piece - orange -->
+  <rect x="240" y="80"  width="34" height="34" rx="3" fill="#f97316"/>
+  <rect x="240" y="118" width="34" height="34" rx="3" fill="#f97316"/>
+  <rect x="278" y="118" width="34" height="34" rx="3" fill="#f97316"/>
+  <rect x="316" y="118" width="34" height="34" rx="3" fill="#f97316"/>
+  <!-- S piece - green -->
+  <rect x="118" y="156" width="34" height="34" rx="3" fill="#4ade80"/>
+  <rect x="156" y="156" width="34" height="34" rx="3" fill="#4ade80"/>
+  <rect x="80"  y="194" width="34" height="34" rx="3" fill="#4ade80"/>
+  <rect x="118" y="194" width="34" height="34" rx="3" fill="#4ade80"/>
+  <!-- T piece - purple -->
+  <rect x="240" y="156" width="34" height="34" rx="3" fill="#a855f7"/>
+  <rect x="278" y="156" width="34" height="34" rx="3" fill="#a855f7"/>
+  <rect x="316" y="156" width="34" height="34" rx="3" fill="#a855f7"/>
+  <rect x="278" y="194" width="34" height="34" rx="3" fill="#a855f7"/>
+  <!-- Title -->
+  <text x="200" y="270" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#06b6d4">TETRIS</text>
+</svg>

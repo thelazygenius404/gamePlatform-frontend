@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0f0f1a"/>
+  <!-- Center line -->
+  <line x1="200" y1="20" x2="200" y2="280" stroke="#ffffff" stroke-width="3" stroke-dasharray="12,10" opacity="0.3"/>
+  <!-- Left paddle -->
+  <rect x="40" y="100" width="16" height="90" rx="8" fill="#ffffff"/>
+  <!-- Right paddle -->
+  <rect x="344" y="110" width="16" height="90" rx="8" fill="#ffffff"/>
+  <!-- Ball -->
+  <circle cx="260" cy="148" r="12" fill="#ffffff"/>
+  <!-- Ball trail -->
+  <circle cx="240" cy="145" r="9"  fill="#ffffff" opacity="0.4"/>
+  <circle cx="222" cy="143" r="6"  fill="#ffffff" opacity="0.2"/>
+  <!-- Score -->
+  <text x="140" y="70" text-anchor="middle" font-family="monospace" font-size="42" font-weight="bold" fill="#ffffff" opacity="0.9">3</text>
+  <text x="260" y="70" text-anchor="middle" font-family="monospace" font-size="42" font-weight="bold" fill="#ffffff" opacity="0.9">2</text>
+  <!-- Title -->
+  <text x="200" y="270" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#ffffff" opacity="0.8">PONG</text>
+</svg>

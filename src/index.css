@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ═══════════════════════════════════════════════════
+   VARIABLES DE THÈME
+═══════════════════════════════════════════════════ */
+:root {
+  --bg:         #f1f5f9;
+  --surface:    #ffffff;
+  --surface-2:  #f8fafc;
+  --surface-3:  #e2e8f0;
+  --border:     #e2e8f0;
+  --border-2:   #cbd5e1;
+  --text:       #0f172a;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+}
+
+html.dark {
+  --bg:         #0a0a12;
+  --surface:    #111827;
+  --surface-2:  #1f2937;
+  --surface-3:  #374151;
+  --border:     #1f2937;
+  --border-2:   #374151;
+  --text:       #f9fafb;
+  --text-muted: #9ca3af;
+  --text-faint: #6b7280;
+}
+
+/* ═══════════════════════════════════════════════════
+   OVERRIDES GLOBAUX
+   (pas besoin de toucher chaque composant)
+═══════════════════════════════════════════════════ */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.bg-gray-950 { background-color: var(--bg)        !important; }
+.bg-gray-900 { background-color: var(--surface)   !important; }
+.bg-gray-800 { background-color: var(--surface-2) !important; }
+.bg-gray-700 { background-color: var(--surface-3) !important; }
+
+.border-gray-800 { border-color: var(--border)  !important; }
+.border-gray-700 { border-color: var(--border-2)!important; }
+
+.text-white    { color: var(--text)       !important; }
+.text-gray-400 { color: var(--text-muted) !important; }
+.text-gray-500 { color: var(--text-faint) !important; }
+.text-gray-600 { color: var(--text-faint) !important; }
+
+input, textarea, select {
+  background-color: var(--surface-2);
+  color: var(--text);
+  border-color: var(--border-2);
+}
+input::placeholder,
+textarea::placeholder { color: var(--text-faint); }
+
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }
+
+*, *::before, *::after {
+  transition: background-color .15s ease, border-color .15s ease, color .1s ease;
+}
+.animate-spin { transition: none !important; }
